@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=EC4A4C&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+𝐒𝐡𝐚𝐢𝐤+𝐌𝐮𝐬𝐭𝐚𝐪+%F0%9F%91%8B;𝕱𝖚𝖑𝖑+𝕾𝖙𝖆𝖈𝖐+ 𝕯𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗+%F0%9F%9A%80;𝖉𝖆𝖙𝖆+𝖆𝖓𝖆𝖑𝖞𝖘𝖙+%F0%9F%93%8A;+𝖜𝖊𝖉+𝖉𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗+%F0%9F%92%BB+𝕬𝕴 +𝖈𝖑𝖔𝖚𝖉+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=EC4A4C&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+SHAIK+MUSTHAQ+%F0%9F%91%8B;𝕱𝖚𝖑𝖑+𝕾𝖙𝖆𝖈𝖐+ 𝕯𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗+%F0%9F%9A%80;𝖉𝖆𝖙𝖆+𝖆𝖓𝖆𝖑𝖞𝖘𝖙+%F0%9F%93%8A;+𝖜𝖊𝖉+𝖉𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗+%F0%9F%92%BB;+𝕬𝕴 +𝖈𝖑𝖔𝖚𝖉+%F0%9F%A4%96" alt="typing svg" />
 </div>
 
 <div align="center">
@@ -105,6 +105,7 @@ const Shaik MUsthaq Ahammed = {
 <div align="center">
   
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmgyNGp5YW43eGM5azNseDhsZ2NoYTFsZ20zY2hwZGhwdTV5bDJkZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ML15sUZFNyMy0Yv55m/giphy.gif" width="60"> 
+</div>
 
 
 *Let's code the future together!*
