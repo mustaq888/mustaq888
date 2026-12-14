@@ -14,7 +14,7 @@
 <img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 ```javascript
-const Shaik MUsthaq Ahammed = {
+const Shaik Musthaq Ahammed = {
     pronouns: "He/Him",
     location: "India 🇮🇳",
     role: "Software developer",
